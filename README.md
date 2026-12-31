@@ -7,8 +7,8 @@ It separates **Confirmed** facts, **Unclear** wording, and **Missing** decisions
 ---
 
 ## Live Links
-- **Live App (Frontend):** `[Add Vercel URL here]`
-- **API (Backend):** `[Add Render URL here]`
+- **Live App (Frontend):** `https://brief-ready-zhqd.onrender.com`
+- **API (Backend):** `https://briefready-tdid.onrender.com`
 
 ---
 
