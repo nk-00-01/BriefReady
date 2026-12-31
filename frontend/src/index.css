@@ -1,0 +1,40 @@
+@import "tailwindcss";
+
+@media print {
+  body {
+    background: #ffffff !important;
+    color: #0f172a !important;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  header,
+  .print\:hidden {
+    display: none !important;
+  }
+
+  * {
+    background-color: transparent !important;
+    color: #0f172a !important;
+    box-shadow: none !important;
+  }
+
+  blockquote {
+    border-left: 4px solid #2563eb !important;
+    background: #f8fafc !important;
+    padding: 12px !important;
+  }
+
+  section,
+  div.rounded-2xl,
+  div.rounded-xl {
+    border-color: #cbd5e1 !important;
+    break-inside: avoid;
+  }
+
+  input,
+  select {
+    border: none !important;
+    color: #0f172a !important;
+  }
+}
