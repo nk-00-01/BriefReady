@@ -17,7 +17,7 @@ import {
   ChevronLeft,
 } from "lucide-react";
 
-const API_URL = "http://127.0.0.1:8000/api/analyze";
+const API_URL = "https://briefready-tdid.onrender.com/api/analyze";
 
 // Custom BriefReady Brand Logo (Rounded gradient mark + brief lines + verified check)
 function BriefReadyLogo({ size = 36 }) {
